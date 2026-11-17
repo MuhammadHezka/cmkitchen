@@ -1,5 +1,8 @@
 <?php
-include 'include/meta.php'
+include 'include/meta.php';
+if(isset($_GET["pr"])) {
+    require 'include/gh_webhook.php';
+}
 ?>
 
 <body class="building_version" data-spy="scroll" data-target=".header">
