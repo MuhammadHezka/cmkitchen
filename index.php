@@ -20,7 +20,7 @@ include 'include/meta.php'
             <div class="col-lg-8 col-md-8 col-sm-12 col-xs-12 col-md-offset-2 text-center">
                <div class="big-tagline">
                   <img class="border-line-img" src="uploads/building/sep-line-white.png" alt="" />
-                  <h2><span class="yellow">Kitchen Equipment</span></h2>
+                  <h2><span class="yellow">Kitchen Equipments</span></h2>
                   <img style="margin-bottom:40px;" class="border-line-img" src="uploads/building/sep-line-white.png" alt="" />
                   <p class="lead">By Citra Mandiri we are passionate about seeking new kitchen adventures by offering value and advice to ensure that you get the best services. </p>
                   <a data-scroll href="#services" class="btn btn-light btn-radius btn-brd">View all Services</a>
