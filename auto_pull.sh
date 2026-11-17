@@ -1,5 +1,5 @@
 #!/bin/bash
 # cd ./ || exit
-git pull origin master
+git pull origin main
 
 chmod +x ~/auto_pull.sh
