@@ -6,7 +6,7 @@
                     <div class="col-lg-12 col-md-12 col-sm-12 col-xs-hidden">
                         <div class="col-lg-6 col-md-6 col-sm-6 col-xs-hidden">
                             <div class="gem-contacts-item gem-contacts-phone">
-                                <a class="phone-icon" href="#" target="_blank" title="phone"><i class="fa fa-phone" aria-hidden="true"></i>+62 813-8599-0281</a>
+                                <a class="phone-icon" href="https://wa.me/628138994227" target="_blank" rel="noopener" title="Hubungi WhatsApp"><i class="fa fa-whatsapp" aria-hidden="true"></i> +62 813-8994-227</a>
                             </div>
                         </div>
                         <div class="top-area-block top-area-socials socials-colored-hover">
@@ -31,7 +31,7 @@
                     <span class="icon-bar"></span>
                     <span class="icon-bar"></span>
                 </button>
-                <a class="navbar-brand" href="index.html"><img src="images/logo-icon1.png" alt="image"><span>Citra Mandiri</span></a>
+                <a class="navbar-brand" href="index.php"><img src="images/logo-icon1.png" alt="Citra Mandiri"><span>Citra Mandiri</span></a>
             </div>
             <div id="navbar" class="navbar-collapse collapse">
                 <ul class="nav navbar-nav navbar-right">

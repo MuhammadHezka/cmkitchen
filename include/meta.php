@@ -25,4 +25,6 @@
 <link rel="stylesheet" href="css/responsive.css">
 <!-- building CSS -->
 <link rel="stylesheet" href="css/building.css">
+<!-- Custom CSS -->
+<link rel="stylesheet" href="css/custom.css?v=contact-modal-center-1">
 </head>

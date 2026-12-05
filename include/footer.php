@@ -1,4 +1,4 @@
-   <!-- footer -->
+<!-- footer -->
    <footer id="footer">
        <div id="footer-widgets" class="container style-1">
            <div class="row">
@@ -6,7 +6,9 @@
                    <div class="widget widget_text">
                        <h2 class="widget-title"><span>ABOUT US</span></h2>
                        <div class="textwidget">
-                           <p>Perusahaan kami merupakan perusahaan yang bergerak di bidang Spesialist Kitchen Equipment & Refrigeration serta Custom unit dapur yang terbuat dari Stainless Steel. Client kami pada dasarnya meliputi pada Restaurant, Pabrik Industri, Hotel, Supermaket dan Pelayanan Makanan.</p>
+                           <p>Perusahaan kami merupakan perusahaan yang bergerak di bidang Spesialist Kitchen Equipment & Refrigeration 
+                             Custom unit dapur yang terbuat dari Stainless Steel. Client kami pada dasarnya meliputi pada Restaurant, Pabrik Industri, Hotel,
+                              Supermaket dan Pelayanan Makanan.</p>
                        </div>
                    </div>
                </div>
@@ -36,7 +38,7 @@
                            </li>
                            <li class="phone clearfix">
                                <span class="hl">Hp:</span>
-                               <span class="text">+62 813 8599 0281</span>
+                               <span class="text">+62 813 8994 227</span>
                            </li>
                            <li class="email clearfix">
                                <span class="hl">E-mail:</span>
@@ -79,10 +81,11 @@
        </div>
    </footer>
    <!-- end footer -->
-   <a href="#home" data-scroll class="dmtop global-radius"><i class="fa fa-angle-up"></i></a>
    <!-- ALL JS FILES -->
    <script src="js/all.js"></script>
    <!-- ALL PLUGINS -->
-   <script src="js/custom.js"></script>
+   <script src="js/custom.js?v=php-contact-modal-3"></script>
    <script src="js/portfolio.js"></script>
    <script src="js/hoverdir.js"></script>
+
+   <?php include 'include/whatsapp.php'; ?>

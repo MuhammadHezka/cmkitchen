@@ -33,8 +33,8 @@
                             <a href="uploads/building_01.jpg" data-rel="prettyPhoto[gal]" class="hoverbutton global-radius"><i class="flaticon-unlink"></i></a>
                             <img src="uploads/building_01.jpg" alt="" class="img-responsive img-rounded">
                         </div>
-                        <h3>improve company stability</h3>
-                        <p>meningkatkan kemantapan perusahaan dengan meraih keuntungan bisnis tiap - tiap tahunnya. </p>
+                        <h3>Stabilitas Perusahaan</h3>
+                        <p>Kami membangun pertumbuhan bisnis yang sehat dan berkelanjutan, sehingga perusahaan tetap kokoh dan dapat dipercaya mitra dari tahun ke tahun. </p>
                     </div>
                     <!-- end service -->
                 </div>
@@ -46,8 +46,8 @@
                             <a href="uploads/building_04.jpg" data-rel="prettyPhoto[gal]" class="hoverbutton global-radius"><i class="flaticon-unlink"></i></a>
                             <img src="uploads/building_04.jpg" alt="" class="img-responsive img-rounded">
                         </div>
-                        <h3>Best Services</h3>
-                        <p>memberikan konsumen kepuasan dengan menyediakan kualitas, harga dan pengiriman barang serta pelayanan terbaik. </p>
+                        <h3>Layanan Terbaik</h3>
+                        <p>Kami memastikan kepuasan pelanggan melalui produk stainless steel berkualitas, harga yang kompetitif, pengiriman tepat waktu, dan pelayanan yang responsif. </p>
                     </div>
                     <!-- end service -->
                 </div>
@@ -59,8 +59,8 @@
                             <a href="uploads/building_05.jpg" data-rel="prettyPhoto[gal]" class="hoverbutton global-radius"><i class="flaticon-unlink"></i></a>
                             <img src="uploads/building_05.jpg" alt="" class="img-responsive img-rounded">
                         </div>
-                        <h3>Create a Reciprocal</h3>
-                        <p>menciptakan suatu timbal balik dengan mengembangkan sebuah strategi gabungan bersama partner yang berprospek dan baik</p>
+                        <h3>Kemitraan yang Saling Menguntungkan</h3>
+                        <p>Kami mengembangkan strategi bersama dengan mitra yang tepat, agar setiap kerja sama memberi nilai dan hasil yang nyata bagi kedua pihak.</p>
                     </div>
                     <!-- end service -->
                 </div>

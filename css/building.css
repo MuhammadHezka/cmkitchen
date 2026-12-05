@@ -264,18 +264,19 @@ body.building_version .section-title h3 {
     padding: 22px;
 }
 #footer {
-    background: url('../images/footer-img.png');
-    background-size: auto auto;
-    padding: 20px 0 0;
-    position: relative;
-    z-index: 1;
-    background-size: cover;
+  background-image: url('../images/Footer-cm.jpeg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  padding: 20px 0 0;
+  position: relative;
+  z-index: 1;
 }
 #footer-widgets .widget {
     position: relative;
     z-index: 1;
     margin-top: 50px;
-    color: #b7b7b7;
+    color: #fff;
 }
 #footer-widgets .widget .widget-title {
     margin-bottom: 36px;
@@ -302,7 +303,7 @@ body.building_version .section-title h3 {
     margin-bottom: 20px;
 }
 #footer-widgets .widget {
-    color: #b7b7b7;
+    color: #fff;
 }
 #footer-widgets .widget ul {
     margin: 0;
@@ -327,7 +328,7 @@ body.building_version .section-title h3 {
     position: relative;
     display: inline-block;
     padding-left: 20px;
-    color: #b7b7b7;
+    color: #fff;
     text-decoration: none;
 }
 #footer-widgets .widget.widget_links ul li a::before {
